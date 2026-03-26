@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Universities | Mirror</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, Arial, sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* LAYOUT */
+.container {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* FILTERS */
+.filters {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    height: fit-content;
+}
+
+.filters h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.filters label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 15px;
+    display: block;
+}
+
+.filters input,
+.filters select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.filter-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* LIST */
+.listing h2 {
+    margin-bottom: 20px;
+}
+
+.university-card {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.university-card:hover {
+    transform: translateY(-4px);
+}
+
+.university-card h3 {
+    font-size: 20px;
+    color: #111827;
+}
+
+.meta {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.tags {
+    margin-top: 12px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-right: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Mirror</div>
+    <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="universities.html">Universities</a>
+        <a href="profile.html">Profile</a>
+    </div>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <!-- FILTERS -->
+    <div class="filters">
+        <h3>Filter Universities</h3>
+
+        <label>Keyword</label>
+        <input type="text" id="keyword" placeholder="University or course">
+
+        <label>Country</label>
+        <select id="country">
+            <option value="">All Countries</option>
+            <option>Albania</option>
+<option>Algeria</option>
+<option>Andorra</option>
+<option>Angola</option>
+<option>Antigua and Barbuda</option>
+<option>Argentina</option>
+<option>Armenia</option>
+<option>Australia</option>
+<option>Austria</option>
+<option>Azerbaijan</option>
+<option>Bahamas</option>
+<option>Bahrain</option>
+<option>Bangladesh</option>
+<option>Barbados</option>
+<option>Belarus</option>
+<option>Belgium</option>
+<option>Belize</option>
+<option>Benin</option>
+<option>Bhutan</option>
+<option>Bolivia</option>
+<option>Bosnia and Herzegovina</option>
+<option>Botswana</option>
+<option>Brazil</option>
+<option>Brunei</option>
+<option>Bulgaria</option>
+<option>Burkina Faso</option>
+<option>Burundi</option>
+<option>Cabo Verde</option>
+<option>Cambodia</option>
+<option>Cameroon</option>
+<option>Canada</option>
+<option>Central African Republic</option>
+<option>Chad</option>
+<option>Chile</option>
+<option>China</option>
+<option>Colombia</option>
+<option>Comoros</option>
+<option>Congo</option>
+<option>Costa Rica</option>
+<option>Croatia</option>
+<option>Cuba</option>
+<option>Cyprus</option>
+<option>Czech Republic</option>
+<option>Denmark</option>
+<option>Djibouti</option>
+<option>Dominica</option>
+<option>Dominican Republic</option>
+<option>DR Congo</option>
+<option>Ecuador</option>
+<option>Egypt</option>
+<option>El Salvador</option>
+<option>Equatorial Guinea</option>
+<option>Eritrea</option>
+<option>Estonia</option>
+<option>Eswatini</option>
+<option>Ethiopia</option>
+<option>Fiji</option>
+<option>Finland</option>
+<option>France</option>
+<option>Gabon</option>
+<option>Gambia</option>
+<option>Georgia</option>
+<option>Germany</option>
+<option>Ghana</option>
+<option>Greece</option>
+<option>Grenada</option>
+<option>Guatemala</option>
+<option>Guinea</option>
+<option>Guinea-Bissau</option>
+<option>Guyana</option>
+<option>Haiti</option>
+<option>Honduras</option>
+<option>Hungary</option>
+<option>Iceland</option>
+<option>India</option>
+<option>Indonesia</option>
+<option>Iran</option>
+<option>Iraq</option>
+<option>Ireland</option>
+<option>Israel</option>
+<option>Italy</option>
+<option>Ivory Coast</option>
+<option>Jamaica</option>
+<option>Japan</option>
+<option>Jordan</option>
+<option>Kazakhstan</option>
+<option>Kenya</option>
+<option>Kiribati</option>
+<option>Kosovo</option>
+<option>Kuwait</option>
+<option>Kyrgyzstan</option>
+<option>Laos</option>
+<option>Latvia</option>
+<option>Lebanon</option>
+<option>Lesotho</option>
+<option>Liberia</option>
+<option>Libya</option>
+<option>Liechtenstein</option>
+<option>Lithuania</option>
+<option>Luxembourg</option>
+<option>Madagascar</option>
+<option>Malawi</option>
+<option>Malaysia</option>
+<option>Maldives</option>
+<option>Mali</option>
+<option>Malta</option>
+<option>Marshall Islands</option>
+<option>Mauritania</option>
+<option>Mauritius</option>
+<option>Mexico</option>
+<option>Micronesia</option>
+<option>Moldova</option>
+<option>Monaco</option>
+<option>Mongolia</option>
+<option>Montenegro</option>
+<option>Morocco</option>
+<option>Mozambique</option>
+<option>Myanmar</option>
+<option>Namibia</option>
+<option>Nauru</option>
+<option>Nepal</option>
+<option>Netherlands</option>
+<option>New Zealand</option>
+<option>Nicaragua</option>
+<option>Niger</option>
+<option>Nigeria</option>
+<option>North Korea</option>
+<option>North Macedonia</option>
+<option>Norway</option>
+<option>Oman</option>
+<option>Pakistan</option>
+<option>Palau</option>
+<option>Palestine</option>
+<option>Panama</option>
+<option>Papua New Guinea</option>
+<option>Paraguay</option>
+<option>Peru</option>
+<option>Philippines</option>
+<option>Poland</option>
+<option>Portugal</option>
+<option>Qatar</option>
+<option>Romania</option>
+<option>Russia</option>
+<option>Rwanda</option>
+<option>Saint Kitts and Nevis</option>
+<option>Saint Lucia</option>
+<option>Saint Vincent and the Grenadines</option>
+<option>Samoa</option>
+<option>San Marino</option>
+<option>Sao Tome and Principe</option>
+<option>Saudi Arabia</option>
+<option>Senegal</option>
+<option>Serbia</option>
+<option>Seychelles</option>
+<option>Sierra Leone</option>
+<option>Singapore</option>
+<option>Slovakia</option>
+<option>Slovenia</option>
+<option>Solomon Islands</option>
+<option>Somalia</option>
+<option>South Africa</option>
+<option>South Korea</option>
+<option>South Sudan</option>
+<option>Spain</option>
+<option>Sri Lanka</option>
+<option>Sudan</option>
+<option>Suriname</option>
+<option>Sweden</option>
+<option>Switzerland</option>
+<option>Syria</option>
+<option>Taiwan</option>
+<option>Tajikistan</option>
+<option>Tanzania</option>
+<option>Thailand</option>
+<option>Timor-Leste</option>
+<option>Togo</option>
+<option>Tonga</option>
+<option>Trinidad and Tobago</option>
+<option>Tunisia</option>
+<option>Turkey</option>
+<option>Turkmenistan</option>
+<option>Tuvalu</option>
+<option>Uganda</option>
+<option>Ukraine</option>
+<option>United Arab Emirates</option>
+<option>United Kingdom</option>
+<option>United States</option>
+<option>Uruguay</option>
+<option>Uzbekistan</option>
+<option>Vanuatu</option>
+<option>Vatican City</option>
+<option>Venezuela</option>
+<option>Vietnam</option>
+<option>Yemen</option>
+<option>Zambia</option>
+<option>Zimbabwe</option>
+        </select>
+
+        <label>Scholarship</label>
+        <select id="scholarship">
+            <option value="">Any</option>
+            <option value="yes">Available</option>
+            <option value="no">Not Available</option>
+        </select>
+
+        <button class="filter-btn" onclick="applyFilters()">Apply Filters</button>
+    </div>
+
+    <!-- LISTING -->
+    <div class="listing">
+        <h2>Universities</h2>
+        <div id="universityList"></div>
+    </div>
+
+</div>
+
+<script>
+const universities = [
+
+
+    {
+    name: "Massachusetts Institute of Technology (MIT)",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Engineering", "Computer Science", "Physics", "Mathematics", "Economics"]
+},
+{
+    name: "Stanford University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Computer Science", "Engineering", "Business", "Medicine", "Law"]
+},
+{
+    name: "Harvard University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Law", "Business", "Medicine", "Economics", "Political Science"]
+},
+{
+    name: "University of Cambridge",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Mathematics", "Physics", "Engineering", "Medicine", "Law"]
+},
+{
+    name: "University of Oxford",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Philosophy", "Law", "Medicine", "History", "Business"]
+},
+{
+    name: "California Institute of Technology (Caltech)",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Physics", "Engineering", "Chemistry", "Astronomy", "Biology"]
+},
+{
+    name: "Princeton University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Mathematics", "Physics", "Economics", "Engineering", "Public Policy"]
+},
+{
+    name: "University of California, Berkeley",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Computer Science", "Engineering", "Business", "Economics", "Biology"]
+},
+{
+    name: "Yale University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Law", "Medicine", "Drama", "History", "Political Science"]
+},
+{
+    name: "Imperial College London",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Engineering", "Medicine", "Business", "Physics", "Computer Science"]
+},
+{
+    name: "ETH Zurich",
+    country: "Switzerland",
+    scholarship: "yes",
+    courses: ["Engineering", "Computer Science", "Physics", "Mathematics", "Architecture"]
+},
+{
+    name: "University of Chicago",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Economics", "Business", "Law", "Medicine", "Physics"]
+},
+{
+    name: "University of Pennsylvania",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Business", "Medicine", "Engineering", "Law", "Nursing"]
+},
+{
+    name: "Columbia University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Journalism", "Business", "Law", "Medicine", "Engineering"]
+},
+{
+    name: "University of Toronto",
+    country: "Canada",
+    scholarship: "yes",
+    courses: ["Engineering", "Computer Science", "Medicine", "Business", "Law"]
+},
+{
+    name: "Cornell University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Engineering", "Hotel Management", "Agriculture", "Architecture", "Business"]
+},
+{
+    name: "University of California, Los Angeles (UCLA)",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Film", "Engineering", "Business", "Medicine", "Psychology"]
+},
+{
+    name: "Johns Hopkins University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Medicine", "Public Health", "Engineering", "International Relations", "Biology"]
+},
+{
+    name: "University College London (UCL)",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Architecture", "Medicine", "Law", "Engineering", "Economics"]
+},
+{
+    name: "University of Michigan",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Business", "Engineering", "Medicine", "Law", "Public Policy"]
+},
+{
+    name: "Northwestern University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Journalism", "Business", "Engineering", "Law", "Medicine"]
+},
+{
+    name: "National University of Singapore (NUS)",
+    country: "Singapore",
+    scholarship: "yes",
+    courses: ["Engineering", "Business", "Computer Science", "Law", "Medicine"]
+},
+{
+    name: "New York University (NYU)",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Business", "Law", "Film", "Arts", "Medicine"]
+},
+{
+    name: "University of Edinburgh",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Medicine", "Engineering", "Law", "Business", "Veterinary Science"]
+},
+{
+    name: "Tsinghua University",
+    country: "China",
+    scholarship: "yes",
+    courses: ["Engineering", "Computer Science", "Business", "Economics", "Architecture"]
+},
+{
+    name: "Peking University",
+    country: "China",
+    scholarship: "yes",
+    courses: ["Economics", "Business", "Law", "Medicine", "International Relations"]
+},
+{
+    name: "Carnegie Mellon University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Computer Science", "Robotics", "Engineering", "Drama", "Business"]
+},
+{
+    name: "Duke University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Medicine", "Business", "Law", "Engineering", "Public Policy"]
+},
+{
+    name: "University of Hong Kong",
+    country: "Hong Kong",
+    scholarship: "yes",
+    courses: ["Business", "Law", "Medicine", "Engineering", "Architecture"]
+},
+{
+    name: "King's College London",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Law", "Medicine", "Dentistry", "Business", "International Relations"]
+},
+{
+    name: "McGill University",
+    country: "Canada",
+    scholarship: "yes",
+    courses: ["Medicine", "Law", "Engineering", "Business", "Music"]
+},
+{
+    name: "Australian National University",
+    country: "Australia",
+    scholarship: "yes",
+    courses: ["International Relations", "Political Science", "Economics", "Law", "Science"]
+},
+{
+    name: "University of Tokyo",
+    country: "Japan",
+    scholarship: "yes",
+    courses: ["Engineering", "Medicine", "Law", "Economics", "Physics"]
+},
+{
+    name: "University of California, San Diego",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Biology", "Engineering", "Computer Science", "Oceanography", "Economics"]
+},
+{
+    name: "London School of Economics (LSE)",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Economics", "Political Science", "Law", "International Relations", "Business"]
+},
+{
+    name: "University of Melbourne",
+    country: "Australia",
+    scholarship: "yes",
+    courses: ["Medicine", "Law", "Business", "Engineering", "Arts"]
+},
+{
+    name: "Nanyang Technological University",
+    country: "Singapore",
+    scholarship: "yes",
+    courses: ["Engineering", "Business", "Computer Science", "Communication", "Education"]
+},
+{
+    name: "University of British Columbia",
+    country: "Canada",
+    scholarship: "yes",
+    courses: ["Forestry", "Business", "Engineering", "Medicine", "Environmental Science"]
+},
+{
+    name: "University of Manchester",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Engineering", "Business", "Medicine", "Computer Science", "Law"]
+},
+{
+    name: "Seoul National University",
+    country: "South Korea",
+    scholarship: "yes",
+    courses: ["Engineering", "Business", "Law", "Medicine", "International Relations"]
+},
+{
+    name: "Kyoto University",
+    country: "Japan",
+    scholarship: "yes",
+    courses: ["Engineering", "Medicine", "Science", "Law", "Economics"]
+},
+{
+    name: "University of Sydney",
+    country: "Australia",
+    scholarship: "yes",
+    courses: ["Medicine", "Law", "Business", "Engineering", "Architecture"]
+},
+{
+    name: "KAIST",
+    country: "South Korea",
+    scholarship: "yes",
+    courses: ["Engineering", "Computer Science", "Physics", "Chemistry", "Business"]
+},
+{
+    name: "University of California, Santa Barbara",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Physics", "Engineering", "Marine Biology", "Computer Science", "Environmental Science"]
+},
+{
+    name: "Brown University",
+    country: "USA",
+    scholarship: "yes",
+    courses: ["Computer Science", "Economics", "Biology", "Engineering", "Public Health"]
+},
+{
+    name: "University of Amsterdam",
+    country: "Netherlands",
+    scholarship: "yes",
+    courses: ["Economics", "Business", "Law", "Social Sciences", "Medicine"]
+},
+{
+    name: "Université PSL",
+    country: "France",
+    scholarship: "yes",
+    courses: ["Physics", "Mathematics", "Economics", "Arts", "Engineering"]
+},
+{
+    name: "University of Bristol",
+    country: "UK",
+    scholarship: "yes",
+    courses: ["Engineering", "Medicine", "Law", "Veterinary Science", "Economics"]
+},
+{
+    name: "University of Queensland",
+    country: "Australia",
+    scholarship: "yes",
+    courses: ["Medicine", "Engineering", "Business", "Environmental Science", "Veterinary Science"]
+},
+{
+    name: "Monash University",
+    country: "Australia",
+    scholarship: "yes",
+    courses: ["Medicine", "Pharmacy", "Business", "Engineering", "Law"]
+    }
+
+];
+
+function renderUniversities(data) {
+    const list = document.getElementById("universityList");
+    list.innerHTML = "";
+
+    data.forEach(u => {
+        list.innerHTML += `
+            <div class="university-card" onclick="openUniversity('${u.name}')">
+                <h3>${u.name}</h3>
+                <div class="meta">${u.country} • Scholarship: ${u.scholarship === 'yes' ? 'Available' : 'No'}</div>
+                <div class="tags">
+                    ${u.courses.map(c => `<span class="tag">${c}</span>`).join("")}
+                </div>
+            </div>
+        `;
+    });
+}
+
+function applyFilters() {
+    const keyword = document.getElementById("keyword").value.toLowerCase();
+    const country = document.getElementById("country").value;
+    const scholarship = document.getElementById("scholarship").value;
+
+    const filtered = universities.filter(u => {
+        return (
+            (keyword === "" || u.name.toLowerCase().includes(keyword)) &&
+            (country === "" || u.country === country) &&
+            (scholarship === "" || u.scholarship === scholarship)
+        );
+    });
+
+    renderUniversities(filtered);
+}
+
+function openUniversity(name) {
+    localStorage.setItem("selectedUniversity", name);
+    window.location.href = "university-details.html";
+}
+
+// INITIAL LOAD
+renderUniversities(universities);
+</script>
+
+<script src="u.script.js"></script>
+
+</body>
+</html>

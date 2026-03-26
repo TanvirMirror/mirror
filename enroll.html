@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mirror | Enrollment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Course Enrollment</h1>
+<p><strong>Mirror</strong> – Quality Study Made Simple</p>
+
+<div class="info-box">
+  <form onsubmit="submitEnrollment(event)">
+    
+    <label>Selected Course</label>
+    <input type="text" id="course" readonly>
+
+    <label>Email</label>
+    <input type="email" id="email" readonly>
+
+    <label>Full Name</label>
+    <input type="text" id="name" required>
+
+    <label>Phone Number</label>
+    <input type="text" id="phone" required>
+
+    <label>Target Band / Score</label>
+    <input type="text" id="target" required>
+
+    <button type="submit">Submit Enrollment</button>
+  </form>
+</div>
+
+<br>
+<a href="dashboard.html">⬅ Back to Dashboard</a>
+
+<script src="script.js"></script>
+</body>
+</html>

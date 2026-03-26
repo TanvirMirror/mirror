@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title> Mirror </title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #1f2937;
+        }
+
+        /* NAVBAR */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 60px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2563eb;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        .login-btn {
+            padding: 8px 16px;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 6px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 80px 60px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #4b5563;
+        }
+
+        .hero-buttons a {
+            padding: 12px 22px;
+            margin-right: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .primary-btn {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .secondary-btn {
+            border: 2px solid #2563eb;
+            color: #2563eb;
+        }
+
+        /* SERVICES */
+        .services {
+            padding: 60px;
+            background-color: #f9fafb;
+        }
+
+        .services h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 30px;
+        }
+
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #6b7280;
+        }
+
+        /* WHY US */
+        .why-us {
+            padding: 60px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .why-item {
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #f3f4f6;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 25px;
+            text-align: center;
+            background-color: #111827;
+            color: #d1d5db;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .service-cards,
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">Mirror (Quality Study Made Simple) </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="university.html">University</a>
+        <a href="ielts.html">IELTS</a>
+        <a href="gre.html">GRE</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Mirror
+            <br> Quality Study Made Simple</h1>
+        <p>
+            Find universities with scholarship from worldwide and prepare for IELTS & GRE —
+            all in one platform.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="primary-btn">Find Universities</a>
+            <a href="#" class="secondary-btn">Start Test Prep</a>
+        </div>
+    </div>
+
+    <div>
+        <img src="https://illustrations.popsy.co/gray/student-studying.svg" 
+             alt="Study Illustration" 
+             width="100%">
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-cards">
+        <div class="card">
+            <h3>🎓 <a href="university.html"> Universities</a></h3>
+            <p>
+                Search and filter universities by country, course,
+                intake and scholarships.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📝 <a href="ielts.html"> IELTS</a></h3>
+            <p>
+                Understand IELTS structure, score requirements
+                and preparation strategy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📊 <a href="gre.html">GRE </a></h3>
+            <p>
+                Learn GRE sections, scoring system and study plans
+                for higher studies.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us">
+    <div class="why-grid">
+        <div class="why-item"> Scholarship</div>
+        <div class="why-item"> Books</div>
+        <div class="why-item"> Rankings</div>
+        <div class="why-item"> Not Selected</div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 StudyAbroad Platform | All Rights Reserved
+</footer>
+
+</body>
+</html>

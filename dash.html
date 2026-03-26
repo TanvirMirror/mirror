@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard | Mirror</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Inter, Arial, sans-serif;
+    }
+
+    body {
+        background-color: #f3f4f6;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        background-color: #ffffff;
+        padding: 16px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: 700;
+        color: #2563eb;
+    }
+
+    .nav-links a {
+        margin-left: 25px;
+        text-decoration: none;
+        font-weight: 600;
+        color: #374151;
+    }
+
+    .nav-links a:hover {
+        color: #2563eb;
+    }
+
+    /* DASHBOARD */
+    .dashboard {
+        padding: 40px;
+    }
+
+    .welcome {
+        background-color: #2563eb;
+        color: white;
+        padding: 30px;
+        border-radius: 16px;
+        margin-bottom: 30px;
+    }
+
+    .welcome h1 {
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    .welcome p {
+        opacity: 0.9;
+    }
+
+    /* CARDS */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background-color: white;
+        padding: 25px;
+        border-radius: 14px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        text-align: center;
+        cursor: pointer;
+        transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        color: #6b7280;
+        font-size: 14px;
+    }
+
+    /* FOOTER */
+    footer {
+        margin-top: 60px;
+        padding: 20px;
+        text-align: center;
+        background-color: #111827;
+        color: #d1d5db;
+    }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Mirror (Quality Study Made Simple) </div>
+    <div class="nav-links">
+        
+        <a href="profile.html">Profile</a>
+        <a href="#">Saved</a>
+        <a href="#">Logout</a>
+    </div>
+</div>
+
+<!-- DASHBOARD CONTENT -->
+<div class="dashboard">
+
+    <!-- WELCOME -->
+    <div class="welcome">
+        <h1>Welcome back 👋</h1>
+        <p>Your study abroad journey starts here</p>
+    </div>
+
+    <!-- ACTION CARDS -->
+    <div class="cards">
+        <div class="card">
+            <h3>🎓 <a href="university.html"> Find Universities</a></h3>
+        
+            <p>Search and filter universities worldwide</p>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Saved Universities</h3>
+            <p>View and manage your saved universities</p>
+        </div>
+
+        <div class="card">
+            <h3>📝 <a href="ielts.html"> IELTS Preparation</a></h3>
+            <p>Check IELTS structure and tips</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 <a href="gre.html">GRE Preparation</a></h3>
+            <p>Learn GRE topics and strategies</p>
+        </div>
+
+        <div class="card">
+            <h3>👤 Profile</h3>
+            <p>Update academic and personal info</p>
+        </div>
+
+        <div class="card">
+            <h3>🔍 Compare Universities</h3>
+            <p>Compare courses, intake & scholarships</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 StudyAbroad Platform | Dashboard
+</footer>
+
+</body>
+</html>
